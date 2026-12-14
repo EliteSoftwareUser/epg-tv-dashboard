@@ -55,11 +55,12 @@ const weeklyData = [
   { week: "Nov 16", engagements: 99,  impressions: 19010, followers: 68 },
   { week: "Nov 23", engagements: 53, impressions: 8571, followers: 30 },
   { week: "Nov 30", engagements: 72, impressions: 9425, followers: 38 },
+  { week: "Dec 07", engagements: 310, impressions: 63394, followers: 110 },
 ];
 
 // ── Derived from data arrays — update by editing weeklyData ──
 const DATA_YEAR      = 2026;
-const TOTAL_FOLLOWERS = 13675;
+const TOTAL_FOLLOWERS = 13730;
 const MONTHLY_GOALS  = { Jul: 700, Aug: 700, Sep: 700 };
 
 const latestWeek = weeklyData[weeklyData.length - 1];
